@@ -1,4 +1,4 @@
-# profile# 👋 Hey, I'm Sanjay G
+ 👋 Hey, I'm Sanjay G
 
 <div align="center">
 
